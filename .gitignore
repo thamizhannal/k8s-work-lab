@@ -1,0 +1,2 @@
+# Credentials: recreate with kubectl create secret (see README)
+mongo-secret.yaml
